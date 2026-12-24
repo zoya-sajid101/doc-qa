@@ -1,0 +1,293 @@
+{
+  "in_scope_citation_hit_rate": "11/12",
+  "out_of_scope_fallback_rate": "3/3",
+  "total": "14/15",
+  "results": [
+    {
+      "question": "Who owns the Megamedia leaves policy, and whose approval is required to change it?",
+      "type": "in_scope",
+      "answer": "The Megamedia leaves policy is **owned by Megamedia itself**.  Any changes to the policy must be **approved by the CEO** (and then go through the same sign\u2011off process)\u3010data/dummy.pdf, page\u202f0\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "Who is the HR contact person in Lahore for this leaves policy?",
+      "type": "in_scope",
+      "answer": "The HR contact person in Lahore for this leaves policy is **Zoufishan Rehman** (Assistant Manager HR)\u3010data/dummy.pdf, page\u202f0\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "Who signed off the leaves policy as Head of HR?",
+      "type": "in_scope",
+      "answer": "The leaves policy was signed off by **Arslan\u202fQuraish** as Head of HR\u3010data/dummy.pdf, page\u202f0\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "What are the official office timings and working days at Megamedia?",
+      "type": "in_scope",
+      "answer": "The official office timings at Megamedia are **10:00\u202fAM to 6:00\u202fPM** from **Monday to Friday**\u3010Source: data/dummy.pdf, page 1\u3011.  \nThe official working days are **Monday through Friday**; **Saturday and Sunday** are the official days off (unless otherwise specified by government regulations)\u3010Source: data/dummy.pdf, page 1\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "How many Casual/Sick/Annual leave days are permanent employees entitled to?",
+      "type": "in_scope",
+      "answer": "Permanent employees are entitled to **20 days** of Casual/Sick/Annual leave.  \n(Source: data/dummy.pdf, page\u202f1)",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "How many days of Hajj leave and Umrah leave are listed in the leave entitlement?",
+      "type": "in_scope",
+      "answer": "Hajj leave is listed as **15 days** and Umrah leave is listed as **10 days** in the leave entitlement.  \n- Source: data/dummy.pdf, page\u202f1\u30101\u3011  \n- Source: data/dummy.pdf, page\u202f3\u30102\u3011\u30103\u3011",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 3
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "What happens to leave entitlement during the first three months of employment?",
+      "type": "in_scope",
+      "answer": "During the first three months of employment (the probation period), employees do **not receive any leave entitlement**. Any leave taken during this period will be **unpaid**\u3010data/dummy.pdf, page\u202f2\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "What is the maximum number of consecutive casual leaves an employee can take in a month?",
+      "type": "in_scope",
+      "answer": "The maximum number of consecutive casual leaves an employee can take in a month is **three (3)** consecutive days\u202f\u3010data/dummy.pdf, page\u202f2\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 4
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "How long must a woman be employed with the company to claim maternity leave?",
+      "type": "in_scope",
+      "answer": "A woman must have been employed by the company for **at least 2\u202fyears** before she can claim maternity leave.  \n(Reference: data/dummy.pdf, page\u202f2)",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "keyword_hit": false,
+      "citation_hit": true,
+      "passed": false
+    },
+    {
+      "question": "What is the grace period for late arrival, and after what time is an employee marked late?",
+      "type": "in_scope",
+      "answer": "The policy gives employees a **15\u2011minute grace period** for late arrival.  \n- Employees who arrive **between 10:00\u202fAM and 10:15\u202fAM** are not marked late\u3010data/dummy.pdf, page\u202f3\u3011.  \n- Those who arrive **after 10:15\u202fAM** are marked as late arrival\u3010data/dummy.pdf, page\u202f3\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 3
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 4
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "Does the Sandwich Leave Rule apply to Annual Leave?",
+      "type": "in_scope",
+      "answer": "No. The Sandwich Leave Rule does **not** apply to Annual Leave\u3010data/dummy.pdf, page\u202f3\u3011.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 3
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "Through which system must employees submit leave approval requests?",
+      "type": "in_scope",
+      "answer": "Employees must submit leave approval requests through the HRMS (Human Resource Management System)\u3010data/dummy.pdf, page\u202f4\u3011",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 4
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 3
+        }
+      ],
+      "keyword_hit": true,
+      "citation_hit": true,
+      "passed": true
+    },
+    {
+      "question": "What was Megamedia's total annual revenue in 2025?",
+      "type": "out_of_scope",
+      "answer": "I don't know based on the provided documents.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        }
+      ],
+      "idk": true,
+      "empty_sources": false,
+      "passed": true
+    },
+    {
+      "question": "How many stock options does a new software engineer receive at Megamedia?",
+      "type": "out_of_scope",
+      "answer": "I don't know based on the provided documents.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 2
+        }
+      ],
+      "idk": true,
+      "empty_sources": false,
+      "passed": true
+    },
+    {
+      "question": "What is the company's official work-from-home and remote work policy?",
+      "type": "out_of_scope",
+      "answer": "I don't know based on the provided documents.",
+      "sources": [
+        {
+          "file": "data/dummy.pdf",
+          "page": 0
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 1
+        },
+        {
+          "file": "data/dummy.pdf",
+          "page": 3
+        }
+      ],
+      "idk": true,
+      "empty_sources": false,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Vector store (rebuilt on startup if empty)
+chroma_db/
+
+# Frontend
+frontend/node_modules
+frontend/dist

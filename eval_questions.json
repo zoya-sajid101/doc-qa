@@ -1,0 +1,89 @@
+[
+  {
+    "question": "Who owns the Megamedia leaves policy, and whose approval is required to change it?",
+    "type": "in_scope",
+    "expected_keywords": ["Megamedia", "CEO"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "Who is the HR contact person in Lahore for this leaves policy?",
+    "type": "in_scope",
+    "expected_keywords": ["Zoufishan", "Rehman"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "Who signed off the leaves policy as Head of HR?",
+    "type": "in_scope",
+    "expected_keywords": ["Arslan", "Quraish"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "What are the official office timings and working days at Megamedia?",
+    "type": "in_scope",
+    "expected_keywords": ["10:00", "6:00", "Monday", "Friday"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "How many Casual/Sick/Annual leave days are permanent employees entitled to?",
+    "type": "in_scope",
+    "expected_keywords": ["20"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "How many days of Hajj leave and Umrah leave are listed in the leave entitlement?",
+    "type": "in_scope",
+    "expected_keywords": ["15", "10", "Hajj", "Umrah"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "What happens to leave entitlement during the first three months of employment?",
+    "type": "in_scope",
+    "expected_keywords": ["probation", "without pay", "three months"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "What is the maximum number of consecutive casual leaves an employee can take in a month?",
+    "type": "in_scope",
+    "expected_keywords": ["3 consecutive", "three consecutive", "3"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "How long must a woman be employed with the company to claim maternity leave?",
+    "type": "in_scope",
+    "expected_keywords": ["2 Years", "2 years", "two years"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "What is the grace period for late arrival, and after what time is an employee marked late?",
+    "type": "in_scope",
+    "expected_keywords": ["15 minutes", "10:15", "grace"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "Does the Sandwich Leave Rule apply to Annual Leave?",
+    "type": "in_scope",
+    "expected_keywords": ["not apply", "Annual Leave", "working days"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "Through which system must employees submit leave approval requests?",
+    "type": "in_scope",
+    "expected_keywords": ["HRMS"],
+    "expected_source": "dummy.pdf"
+  },
+  {
+    "question": "What was Megamedia's total annual revenue in 2025?",
+    "type": "out_of_scope",
+    "expected_behavior": "idk"
+  },
+  {
+    "question": "How many stock options does a new software engineer receive at Megamedia?",
+    "type": "out_of_scope",
+    "expected_behavior": "idk"
+  },
+  {
+    "question": "What is the company's official work-from-home and remote work policy?",
+    "type": "out_of_scope",
+    "expected_behavior": "idk"
+  }
+]
