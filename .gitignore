@@ -6,6 +6,16 @@
 # Vector store (rebuilt on startup if empty)
 chroma_db/
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
 # Frontend
-frontend/node_modules
-frontend/dist
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
